@@ -30,7 +30,10 @@ Let op:
 
 ## Een nettere foto
 
-Claude maakt zelf geen foto's in dit pakket. Geef deze prompt om te plakken in ChatGPT of Gemini, met de eigen foto erbij:
+Kijk of je in deze chat een koppeling hebt die beelden kan bewerken, zoals Higgsfield.
+
+- **Wel een koppeling:** zeg dat elke foto credits kost en vraag of het mag. Pas na een ja maak je de nette foto, met de eigen foto van de verkoper als vertrekpunt en de prompt hieronder.
+- **Geen koppeling:** zeg dat Higgsfield te koppelen is via Plugins > Connectoren, of dat dezelfde prompt werkt in ChatGPT of Gemini met de eigen foto erbij. Geef de prompt om te plakken.
 
 ```
 Maak de achtergrond van deze foto rustig en licht. Laat het voorwerp zelf precies zoals het is: zelfde kleur, zelfde vorm, en elk krasje blijft zichtbaar. Voeg niks toe.

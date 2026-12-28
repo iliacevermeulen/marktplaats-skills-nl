@@ -31,8 +31,8 @@ Eén teken is nog geen bewijs. Een code, een betaallink of vooraf geld vragen is
 
 1. **Indruk:** lijkt normaal, twijfel of stop.
 2. **Waarom:** de zin uit het bericht en wat eraan opvalt. Zeg ook wat er wel normaal is.
-3. **Wat je nu doet.** Bij stop: niet antwoorden, nergens op klikken, de persoon melden bij het platform. In België kan je het bericht doorsturen naar suspicious@safeonweb.be.
+3. **Wat je nu doet.** Bij stop: niet antwoorden, nergens op klikken, de persoon melden bij het platform. In België kan je het bericht doorsturen naar verdacht@safeonweb.be.
 
-Gaf iemand al bankgegevens of een code door? Zet dit dan bovenaan: bel Card Stop op 078 170 170 en daarna je bank. Is er geld weg, doe dan aangifte bij de politie.
+Gaf iemand al bankgegevens of een code door? Zet dit dan bovenaan: bel meteen Fraudstop op 078 170 170 (hetzelfde nummer als Card Stop) en daarna je bank. Is er geld weg, doe dan aangifte bij de politie.
 
 Open nooit zelf een link uit het bericht.
