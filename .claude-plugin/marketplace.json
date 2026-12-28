@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "marktplaats-skills-nl",
+  "description": "Dertien Nederlandstalige skills om tweedehands te verkopen met Claude",
+  "owner": {
+    "name": "Iliace Vermeulen",
+    "url": "https://digiduckai.com"
+  },
+  "plugins": [
+    {
+      "name": "marktplaats-nl",
+      "description": "Dertien Nederlandstalige Claude-skills om tweedehands te verkopen: zoekertje, prijs, foto's, antwoorden aan kopers en hulp tegen oplichters. Jij plaatst en jij beslist.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/iliacevermeulen/marktplaats-skills-nl"
+    }
+  ]
+}

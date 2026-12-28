@@ -1,0 +1,19 @@
+{
+  "name": "marktplaats-nl",
+  "description": "Dertien Nederlandstalige Claude-skills om tweedehands te verkopen: zoekertje, prijs, foto's, antwoorden aan kopers en hulp tegen oplichters. Jij plaatst en jij beslist.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Iliace Vermeulen",
+    "url": "https://digiduckai.com"
+  },
+  "homepage": "https://github.com/iliacevermeulen/marktplaats-skills-nl",
+  "repository": "https://github.com/iliacevermeulen/marktplaats-skills-nl",
+  "license": "MIT",
+  "keywords": [
+    "marktplaats",
+    "tweedehands",
+    "nederlands",
+    "vlaams",
+    "skills"
+  ]
+}
